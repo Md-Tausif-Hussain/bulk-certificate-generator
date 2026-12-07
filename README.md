@@ -211,3 +211,9 @@ Optional environment variables:
 - `MAX_RECIPIENTS` – defaults to `1000`.
 
 Example PostgreSQL deployments can set `DATABASE_URL` to a SQLAlchemy PostgreSQL URL and install the corresponding PostgreSQL driver.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
+
+You are free to use, modify, and distribute this software in accordance with the license terms.
