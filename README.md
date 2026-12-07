@@ -22,15 +22,15 @@ The API provides interactive documentation through Swagger UI, allowing users to
 
 ### Completed Job Status
 
-![Completed Job](docs/images/job-status-completed.png)
+![Completed Job](docs/images/job-status-completed.png.png)
 
 ### Individual Certificate Download
 
-![Individual PDF Download](docs/images/individual-certificate-download.png)
+![Individual PDF Download](docs/images/individual-certificate-download.png.png)
 
 ### Bulk ZIP Download
 
-![ZIP Download](docs/images/zip-download.png)
+![ZIP Download](docs/images/zip-download.png.png)
 
 
 
