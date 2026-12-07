@@ -177,18 +177,34 @@ Files are stored under `generated/job_<job_id>/certificate_<certificate_id>.pdf`
 ## Project structure
 
 ```text
-app/
-  config.py        Environment-based settings
-  database.py      SQLAlchemy engine and session dependency
-  models.py        Job and Certificate database models
-  schemas.py       Pydantic request/response schemas
-  validation.py    Recipient-level validation helper
-  certificate.py   Fixed PDF template
-  processing.py    Background bulk processing
-  main.py          FastAPI routes
- tests/
-  conftest.py      Isolated test database setup
-  test_jobs.py     API, validation, generation, failure and download tests
+bulk-certificate-generator/
+│
+├── app/
+│   ├── __init__.py
+│   ├── certificate.py
+│   ├── config.py
+│   ├── database.py
+│   ├── main.py
+│   ├── models.py
+│   ├── processing.py
+│   ├── schemas.py
+│   └── validation.py
+│
+├── tests/
+│   ├── conftest.py
+│   └── test_jobs.py
+│
+├── docs/
+│   └── images/
+│
+├── .github/
+│   └── workflows/
+│       └── tests.yml
+│
+├── .gitignore
+├── LICENSE
+├── README.md
+└── requirements.txt
 ```
 
 ## Configuration
