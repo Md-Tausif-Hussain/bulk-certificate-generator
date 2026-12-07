@@ -5,6 +5,22 @@
 
 A Python REST API that accepts one bulk request, validates recipients independently, generates PDF certificates from one fixed template, tracks progress in a relational database, and supports individual and ZIP downloads.
 
+
+## API Documentation
+
+The API provides interactive documentation through Swagger UI, allowing users to explore endpoints, inspect request schemas, and understand API responses.
+
+### Swagger UI – Available Endpoints
+
+![Swagger UI Overview](docs/images/swagger-overview.png.png)
+
+### Create Bulk Certificate Generation Job
+
+The `POST /jobs` endpoint accepts recipient details and returns a job ID for tracking certificate generation progress.
+
+![Create Job Endpoint](docs/images/create-job-endpoint.png.png)
+
+
 ## Tech stack
 
 - FastAPI – REST API and interactive OpenAPI documentation
