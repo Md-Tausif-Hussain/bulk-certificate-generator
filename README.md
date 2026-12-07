@@ -10,15 +10,28 @@ A Python REST API that accepts one bulk request, validates recipients independen
 
 The API provides interactive documentation through Swagger UI, allowing users to explore endpoints, inspect request schemas, and understand API responses.
 
+## API Screenshots
+
 ### Swagger UI – Available Endpoints
 
 ![Swagger UI Overview](docs/images/swagger-overview.png.png)
 
 ### Create Bulk Certificate Generation Job
 
-The `POST /jobs` endpoint accepts recipient details and returns a job ID for tracking certificate generation progress.
-
 ![Create Job Endpoint](docs/images/create-job-endpoint.png.png)
+
+### Completed Job Status
+
+![Completed Job](docs/images/job-status-completed.png)
+
+### Individual Certificate Download
+
+![Individual PDF Download](docs/images/individual-certificate-download.png)
+
+### Bulk ZIP Download
+
+![ZIP Download](docs/images/zip-download.png)
+
 
 
 ## Tech stack
