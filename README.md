@@ -33,6 +33,30 @@ The API provides interactive documentation through Swagger UI, allowing users to
 ![ZIP Download](docs/images/zip-download.png.png)
 
 
+## System Architecture
+
+```mermaid
+flowchart TD
+    A[Client] --> B[FastAPI REST API]
+    B --> C[Pydantic Job Validation]
+    C --> D[Create Job in SQLite]
+    D --> E[Return Job ID - HTTP 202]
+    D --> F[Background Processing]
+
+    F --> G[Validate Each Recipient]
+    G --> H[Generate PDF using ReportLab]
+    H --> I[Save PDF Files]
+    I --> J[Update Certificate Status in SQLite]
+
+    J --> K[GET Job Status]
+    I --> L[Individual PDF Download]
+    I --> M[Bulk ZIP Download]
+    
+    K --> N[Client]
+    L --> N
+    M --> N
+```
+
 
 ## Tech stack
 
