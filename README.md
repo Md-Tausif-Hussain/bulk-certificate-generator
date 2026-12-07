@@ -1,6 +1,10 @@
 
 [![Python Tests](https://github.com/Md-Tausif-Hussain/bulk-certificate-generator/actions/workflows/tests.yml/badge.svg)](https://github.com/Md-Tausif-Hussain/bulk-certificate-generator/actions/workflows/tests.yml)
 
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+
 # Bulk Certificate Generator API
 
 A Python REST API that accepts one bulk request, validates recipients independently, generates PDF certificates from one fixed template, tracks progress in a relational database, and supports individual and ZIP downloads.
